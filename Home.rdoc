@@ -21,7 +21,8 @@ for i=1:size(scs_m.objs)
 
              elseif typeof(scs_m.objs(i).gui)~="SUPER_f" then
                  if typeof(scs_m.objs(i).gui)~="SPLIT_f" then
-                    m=m+1;               mputl(["cJSON_AddNumberToObject(json,"""+funs(m)+"_"+string(m)+":"",total_"+funs(m)+"_"+string(m)+");"], fd);
+                    m=m+1;  
+             mputl(["cJSON_AddNumberToObject(json,"""+funs(m)+"_"+string(m)+":"",total_"+funs(m)+"_"+string(m)+");"], fd);
                  end
              end
        end
